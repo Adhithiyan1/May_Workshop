@@ -1,1 +1,5 @@
 WS/
+
+__pycache__/
+
+linear_regression.pkl
